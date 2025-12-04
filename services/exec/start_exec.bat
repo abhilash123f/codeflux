@@ -1,0 +1,3 @@
+@echo off
+echo Starting CodeFlux Execution Service...
+python main.py
